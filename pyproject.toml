@@ -6,6 +6,8 @@ readme = "README.md"
 authors = [
     { name = "Shavkatjon Yuldashev", email = "shavkatjon.yuldashev.0411@gmail.com" }
 ]
+license = "LicenseRef-All-Rights-Reserved"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "anthropic>=2.3.0",

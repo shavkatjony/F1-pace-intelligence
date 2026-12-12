@@ -324,6 +324,12 @@ Restarting needs an F1TV Access subscription or a new data source such as OpenF1
 
 Not sure where to start? The [documentation index](docs/README.md#start-here) suggests a path for each kind of reader.
 
+## License and notice
+
+© 2026 Shavkatjon Yuldashev. All rights reserved. The code is public to view, not to reuse: see [LICENSE](LICENSE). For permission requests, email shavkatjon.yuldashev.0411@gmail.com.
+
+F1 Pace Intelligence is an unofficial project and is not associated in any way with the Formula 1 companies. F1, FORMULA ONE, FORMULA 1, GRAND PRIX and related marks are trade marks of Formula One Licensing B.V. Timing data comes from the official F1 timing feed through FastF1 and belongs to its owners.
+
 ---
 
 **Shavkatjon Yuldashev** · Data Scientist / ML Engineer focused on end-to-end data products · Korea · [GitHub](https://github.com/shavkatjony)
